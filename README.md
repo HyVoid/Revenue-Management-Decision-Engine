@@ -668,6 +668,17 @@ This workbook was designed around five operational principles:
 </details>
 ---
 
+## About Theseus Workshop
+
+**Practical Tools for Clearer Business Decisions.**
+
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
+
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
+
+---
+
 ## Other Tools in This Series
 
 This project is part of a growing collection of lightweight decision-support tools designed to help operators make better decisions without deploying enterprise software.
@@ -790,3 +801,21 @@ The design philosophy emphasizes:
 - Long-term maintainability
 
 If this project helps improve your pricing workflow, consider starring the repository to support future development.
+
+---
+
+## Keep Thinking with Theseus Workshop
+
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
+
+1. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+2. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+3. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
+
+---
+
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
